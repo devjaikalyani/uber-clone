@@ -220,7 +220,7 @@ STRIPE_PUBLISHABLE_KEY=pk_test_xxx
 ### 2. WhatsApp Notification
 
 1. Navigate to WhatsApp tab
-2. Enter phone number with country code (+919876543210)
+2. Enter phone number with country code (+91)
 3. Select template:
    - `ride_confirmation_1` - Ride booking confirmation
    - `payment_confirmation_1` - Payment success notification
