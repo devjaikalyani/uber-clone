@@ -592,7 +592,7 @@ MIT License - Free to use for learning and interviews
 
 ## 👨‍💻 Author
 
-Your Name - [GitHub Profile](https://github.com/yourusername)
+Your Name - [GitHub Profile](https://github.com/devjaikalyani)
 
 ## 🙏 Acknowledgments
 
