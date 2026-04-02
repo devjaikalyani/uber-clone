@@ -1,0 +1,129 @@
+
+/* ================================================ */
+/* frontend/src/components/Payment/PaymentForm.css */
+/* Uber Style Dark Theme                            */
+/* ================================================ */
+
+.card-element-container {
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--uber-gray, #2d2d2d);
+  border-radius: 12px;
+  background: var(--uber-gray-dark, #1f1f1f);
+  transition: all 0.2s ease;
+}
+
+.card-element-container:focus-within {
+  border-color: var(--uber-white, #ffffff);
+  background: var(--uber-dark, #141414);
+}
+
+.payment-result {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.payment-result.success {
+  background: rgba(52, 211, 153, 0.15);
+  border: 1px solid var(--uber-green, #34d399);
+  color: var(--uber-green, #34d399);
+}
+
+.payment-result.error {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid var(--uber-danger, #ef4444);
+  color: var(--uber-danger, #ef4444);
+}
+
+.result-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.payment-result.success .result-icon {
+  background: var(--uber-green, #34d399);
+  color: var(--uber-black, #000000);
+}
+
+.payment-result.error .result-icon {
+  background: var(--uber-danger, #ef4444);
+  color: var(--uber-white, #ffffff);
+}
+
+.payment-result h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--uber-white, #ffffff);
+}
+
+.payment-result p {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.payment-result small {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.test-cards {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: var(--uber-gray-dark, #1f1f1f);
+  border-radius: 12px;
+  border: 1px solid var(--uber-gray, #2d2d2d);
+}
+
+.test-cards h3 {
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  color: var(--uber-gray-light, #545454);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.test-cards table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.test-cards th,
+.test-cards td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--uber-gray, #2d2d2d);
+}
+
+.test-cards th {
+  background: var(--uber-dark, #141414);
+  font-weight: 500;
+  color: var(--uber-gray-light, #545454);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.test-cards td {
+  font-family: 'SF Mono', 'Courier New', monospace;
+  font-size: 0.875rem;
+  color: var(--uber-white, #ffffff);
+}
